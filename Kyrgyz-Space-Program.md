@@ -4,7 +4,7 @@
 
 Если Вы девушка и хотите записать в школу по спутникостроению, то Вам сюда [сюда](https://kloop.kg/kyrgyz-space-program-for-girls/)
 
-Если Вы уже записались, заполните анкету по определению навыков здесь [здесь](https://goo.gl/forms/p0TRr8r5ZKLG4O7u1)
+Если Вы уже записались, заполните анкету по определению навыков [здесь](https://goo.gl/forms/p0TRr8r5ZKLG4O7u1)
 
 Почитайте/посмотрите общую информацию о кубсате [здесь](https://github.com/kyrgyzsatellite/knowledge/wiki/knowledge-base)
 
