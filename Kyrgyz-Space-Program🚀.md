@@ -2,9 +2,9 @@
 
 Мы строим первый в истории Кыргызстана спутник!
 
-Если Вы девушка и хотите записаться в школу по спутникостроению, то Вам сюда [жмите](https://kloop.kg/kyrgyz-space-program-for-girls/)
+Если Вы девушка и хотите записаться в школу по спутникостроению, то Вам сюда [жмите](https://kloop.kg/kyrgyz-space-program-for-girls/).
 
-Если Вы уже записались, заполните анкету по определению навыков [здесь](https://goo.gl/forms/FXWyCellP6iNQrhB3)
+Если Вы уже записались, заполните [анкету](https://goo.gl/forms/FXWyCellP6iNQrhB3) по определению навыков.
 
 Почитайте/посмотрите общую информацию о кубсате [в базе знаний](https://github.com/kyrgyzsatellite/knowledge/wiki/knowledge-base)
 
