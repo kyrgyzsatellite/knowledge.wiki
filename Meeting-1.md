@@ -9,6 +9,7 @@
 1.  Twitter на русском: @KyrgyzSatellite; на английском: @GirlsSatellite
 2.  Facebook: https://m.facebook.com/Satellite.kg/
 3.  VK: https://m.vk.com/club161775562
+4.  Instagram: https://www.instagram.com/kyrgyzsatellite/ 
 
 ### Важные даты: 
 1.	5 марта – начало обучения. 
@@ -21,9 +22,9 @@
 1.	PR кампания 
 - Twitter Eng – Маша +996550367838 – Пишите ей, если хотите помогать вести Twitter на английском
 - Twitter рус – Айсулуу +996771473074 – Пишите ей, если хотите помогать вести Twitter на русском
-- Instagram – нужны девочки для раскрутки инстаграма
-- VK – нужны девочки для ведения страницы
-- Facebook – нужны девочки для ведения страницы
+- Instagram  и Facebook – Чолпон +996553589797 - Пишите ей, если хотите помогать вести Facebook и Instagram 
+- VK – Аяна +996779080819 - Пишите ей, если хотите помогать вести VK
+
 По контенту обращайтесь пока к Маше и Бермет и почитайте информацию в базе данных https://github.com/kyrgyzsatellite/knowledge/wiki , чтобы знать что мы продвигаем =))) 
 
 2.	Сбор средств/фандрэйзинг
