@@ -8,7 +8,7 @@
 
 Почитайте/посмотрите общую информацию о кубсате [в базе знаний](https://github.com/kyrgyzsatellite/knowledge/wiki/knowledge-base)
 
-Шэрьте ссылку для сбора средств на наш спутник [patreon](https://www.patreon.com/kyrgyzspaceprogram/posts)
+Шэрьте ссылку [patreon](https://www.patreon.com/kyrgyzspaceprogram/posts) для сбора средств на наш спутник 
 
 Подписывайтесь и делитесь нашим каналом на твиттере @KyrgyzSatellite и @GirlsSatellite
 
