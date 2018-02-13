@@ -15,3 +15,5 @@
 
 8. [Space mission](https://www.edx.org/course/space-mission-design-and-operations-0)
 
+9. [Course outline](https://drive.google.com/open?id=11s5C1TWgpTN7udx_5-TdWh8XBykPvIgl)
+
