@@ -10,3 +10,7 @@
 5. [_Про российский спутник Маяк_](https://www.youtube.com/watch?v=y96LIbAjlS4)
 
 6. [_О кубсате на русском_](https://www.youtube.com/watch?v=2eQB9pSEdHs)
+
+7. [E-course](https://www.newspaceindia.com/course-on-piconanomicro-satellites-design/)
+
+8. [Space mission](https://www.edx.org/course/space-mission-design-and-operations-0)
