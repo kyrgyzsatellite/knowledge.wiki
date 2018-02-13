@@ -17,3 +17,11 @@
 
 9. [Course outline](https://drive.google.com/open?id=11s5C1TWgpTN7udx_5-TdWh8XBykPvIgl)
 
+https://www.spaceedu.net 
+
+www.endurosat.com 
+
+https://www.endurosat.com/education-and-academia/
+
+https://spaceport.academy/en/missions 
+
